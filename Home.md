@@ -2,7 +2,7 @@
 
 # Instalación
 
-En el libro Desarrollo web ágil con Symfony2 se expica detalladamente cómo instalar bien Symfony2 y la aplicación Cupon. El siguiente listado resume todos los pasos necesarios:
+El siguiente listado resume todos los pasos necesarios:
 
 mkdir cupon
 git clone git://github.com/javiereguiluz/Cupon.git cupon
