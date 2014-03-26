@@ -4,10 +4,10 @@
 
 El siguiente listado resume todos los pasos necesarios:
 
-mkdir cupon
-git clone git://github.com/javiereguiluz/Cupon.git cupon
-cd cupon
-curl -s https://getcomposer.org/installer | php (esta es la forma recomendada de instalar Composer. Si tienes problemas, utiliza alguna de las alternativas explicadas en la documentación de Composer)
-php composer.phar install
-chmod -R 777 app/cache app/logs (lee la sección Setting up Permissions para hacer esto de forma más elegante)
+1. mkdir practicas
+1. git clone git://github.com/javiereguiluz/Cupon.git cupon
+1. cd cupon
+1. curl -s https://getcomposer.org/installer | php (esta es la forma recomendada de instalar Composer. Si tienes problemas, utiliza alguna de las alternativas explicadas en la documentación de Composer)
+1. php composer.phar install
+1. chmod -R 777 app/cache app/logs (lee la sección Setting up Permissions para hacer esto de forma más elegante)
 Configura bien tu servidor web
