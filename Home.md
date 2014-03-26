@@ -1,4 +1,4 @@
-Aplicación Web Práctica profesional UAO para Symfony 2.3.x
+# # Aplicación Web Práctica profesional UAO para Symfony 2.3.x
 
 Instalación
 
