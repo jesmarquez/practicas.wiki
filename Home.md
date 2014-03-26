@@ -1,6 +1,6 @@
-# # Aplicación Web Práctica profesional UAO para Symfony 2.3.x
+# Aplicación Web Práctica profesional UAO para Symfony 2.3.x
 
-Instalación
+# Instalación
 
 En el libro Desarrollo web ágil con Symfony2 se expica detalladamente cómo instalar bien Symfony2 y la aplicación Cupon. El siguiente listado resume todos los pasos necesarios:
 
