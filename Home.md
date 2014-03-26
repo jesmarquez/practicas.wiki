@@ -5,7 +5,7 @@
 El siguiente listado resume todos los pasos necesarios:
 
 1. mkdir practicas
-1. git clone git://github.com/javiereguiluz/Cupon.git cupon
+1. git clone git://github.com/jesmarquez/practicas.git practicas
 1. cd cupon
 1. curl -s https://getcomposer.org/installer | php (esta es la forma recomendada de instalar Composer. Si tienes problemas, utiliza alguna de las alternativas explicadas en la documentación de Composer)
 1. php composer.phar install
