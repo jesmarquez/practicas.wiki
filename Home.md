@@ -1,6 +1,6 @@
 # Aplicación Web Práctica profesional UAO para Symfony 2.3.x
 
-# Instalación
+###  Instalación
 
 El siguiente listado resume todos los pasos necesarios:
 
