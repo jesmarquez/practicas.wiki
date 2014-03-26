@@ -11,4 +11,6 @@ El siguiente listado resume todos los pasos necesarios:
 1. php composer.phar install
 1. chmod -R 777 app/cache app/logs
 
+Para la generación de la base de datos:
+php app/console doctrine:schema:create 
 Configura bien tu servidor web
