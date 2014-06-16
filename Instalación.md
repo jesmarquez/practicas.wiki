@@ -12,7 +12,7 @@ El siguiente listado resume todos los pasos necesarios:
 1. chmod -R 777 app/cache app/logs
 1. php app/console cache:clear --env=prod --no-debug
 1. php app/console assetic:dump --env=prod --no-debug
-
+1. chmod -R 777 /web/uploads
 
 Para la generación de la base de datos:
 php app/console doctrine:schema:create 
