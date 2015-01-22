@@ -1,6 +1,6 @@
-Upgrading symfony
+## Upgrading symfony
 composer update symfony/symfony
 php app/console cache:clear
 
-Updating symfony applications
+## Updating symfony applications
 composer update
