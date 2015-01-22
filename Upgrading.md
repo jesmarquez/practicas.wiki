@@ -1,4 +1,4 @@
-Upg****rading symfony
+Upgrading symfony
 composer update symfony/symfony
 php app/console cache:clear
 
