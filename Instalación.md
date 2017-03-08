@@ -15,7 +15,7 @@ El siguiente listado resume todos los pasos necesarios:
 1. chmod -R 777 web/uploads
 
 Para la generación de la base de datos:
-php app/console doctrine:database:create
-php app/console doctrine:schema:create
+1. php app/console doctrine:database:create
+1. php app/console doctrine:schema:create
  
 Configura bien tu servidor web
