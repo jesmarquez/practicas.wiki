@@ -16,5 +16,6 @@ El siguiente listado resume todos los pasos necesarios:
 
 Para la generación de la base de datos:
 php app/console doctrine:database:create
+php app/console doctrine:schema:create
  
 Configura bien tu servidor web
